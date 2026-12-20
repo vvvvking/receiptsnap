@@ -63,15 +63,10 @@ python -m http.server 8080
 
 Or drop `index.html` on any static host / your own domain. The app calls the API from the browser, so the API must allow cross-origin requests (NovAI's `/v1` does, and most OpenAI-compatible gateways do).
 
-## Pricing
+## Free & open source
 
-| Plan | Price | What you get |
-|---|---|---|
-| **Open source** | **$0** forever | Full app, BYOK, self-host; you only pay your API provider for tokens |
-| **Pro** | **$9 / month** | Managed mode (we host and configure the API — no key setup), batch up to 200 + Excel export, custom categories and saved merchant rules, priority email support (24h) |
-| **Self-host** | $0 + your infra | Clone, fork, embed under MIT |
+All NovAI apps are **free and open source (MIT)**. Bring your own API key (BYOK) or self-host; you only pay your API provider for tokens. There are no plans, subscriptions or hosted/managed service right now — paid plans will only be offered once billing is ready.
 
-To subscribe to Pro or ask a question: **support@aiapi-pro.com** (online subscription checkout is being finalized).
 
 ## How it works
 
